@@ -24,7 +24,7 @@ def main():
     prefix = 'AI-Visual-Editor/'
     with zipfile.ZipFile(output, 'w', compression=zipfile.ZIP_DEFLATED) as archive:
         for name in files:
-            if name:
+            if name and not name.lower().startswith(('output', 'firme/', 'cornici/', 'cornici_mask/', 'maschere/')):
                 archive.write(root / name, prefix + name)
         for path in sorted(runtime.rglob('*')):
             if path.is_file() and '__pycache__' not in path.parts and path.suffix != '.pyc':

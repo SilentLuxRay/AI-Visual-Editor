@@ -45,7 +45,7 @@ Everything is **non-destructive**: the tool always works on a copy and never mod
 
 ### Windows: ready-to-run portable package
 
-Download **AI-Visual-Editor-v2.37-Windows-Portable.zip** from the [latest release](https://github.com/SilentLuxRay/AI-Visual-Editor/releases/latest), extract the whole archive and double-click **Start AI Visual Editor.cmd**. This package includes a dedicated Python 3.10 runtime, Pillow and drag-and-drop support; no system Python installation is required. Keep the `runtime` folder with the application when moving it.
+Download **AI-Visual-Editor-v2.38-Windows-Portable.zip** from the [latest release](https://github.com/SilentLuxRay/AI-Visual-Editor/releases/latest), extract the whole archive and double-click **Start AI Visual Editor.cmd**. This package includes a dedicated Python 3.10 runtime, Pillow and drag-and-drop support; no system Python installation is required. Keep the `runtime` folder with the application when moving it.
 
 The portable package starts with empty personal text settings and includes only the public example assets. Existing installations can retain their settings and assets: extract into a separate folder and copy your configuration and asset folders across. The built-in updater updates the application script; runtime upgrades require a new portable package.
 
