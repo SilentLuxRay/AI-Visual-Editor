@@ -68,6 +68,26 @@ try:
 except ImportError:
     DND_AVAILABLE = False
 
+def generation_info(image):
+    info = dict(image.info)
+    if info.get("parameters") or "exif" not in info:
+        return info
+    try:
+        comment = image.getexif().get_ifd(34665).get(37510)
+        if isinstance(comment, bytes):
+            if comment.startswith(b"UNICODE\x00"):
+                data = comment[8:]
+                enc = "utf-16" if data.startswith((b"\xff\xfe", b"\xfe\xff")) else "utf-16-be"
+                comment = data.decode(enc)
+            else:
+                comment = comment.removeprefix(b"ASCII\x00\x00\x00").decode("utf-8")
+        if isinstance(comment, str) and re.search(r"(?:^|\n)\s*(?:Steps:\s*\d+|Negative prompt:)", comment):
+            info["parameters"] = comment.strip("\x00")
+    except (ValueError, TypeError, OSError, AttributeError, SyntaxError):
+        pass
+    return info
+
+
 class ImageProcessor:
     def __init__(self, root):
         self.root = root
@@ -2265,7 +2285,7 @@ class ImageProcessor:
         p = path if path else filedialog.askopenfilename()
         if not p: return
         self.current_file_path = p; self.orig_filename = os.path.splitext(os.path.basename(p))[0]
-        img = Image.open(p); self.info_buffer = img.info; self.orig_img = img.convert("RGBA"); ow, oh = self.orig_img.size
+        img = Image.open(p); self.info_buffer = generation_info(img); self.orig_img = img.convert("RGBA"); ow, oh = self.orig_img.size
         self._mosaic_base = self.orig_img.copy()  # snapshot pulito per il pennello mosaico
         self.mosaic_regions.clear()  # reset mosaic on new image load
         # estrai seed dai metadati
@@ -2768,7 +2788,7 @@ class ImageProcessor:
                 im = Image.open(p)
                 self.collage_images.append({
                     "path": p, "name": os.path.splitext(os.path.basename(p))[0],
-                    "img": im.convert("RGBA"), "info": dict(im.info), "offx": 0.5, "offy": 0.5,
+                    "img": im.convert("RGBA"), "info": generation_info(im), "offx": 0.5, "offy": 0.5,
                 })
             except Exception:
                 pass
