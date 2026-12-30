@@ -1,0 +1,13 @@
+{
+  "id": "io.github.silentluxray.manga",
+  "api": 1,
+  "name": "Manga",
+  "description": "Create multipage comics with covers, custom panels, layers, speech bubbles and text presets. Reorder pages on the timeline, add signatures and page numbers, then export PNGs, JPEGs or one PDF.",
+  "project_extensions": [
+    ".avecomic",
+    ".avecollage"
+  ],
+  "kind": "workspace",
+  "version": "1.0.0",
+  "author": "SilentLuxRay"
+}

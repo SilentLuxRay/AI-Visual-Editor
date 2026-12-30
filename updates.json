@@ -1,0 +1,50 @@
+{
+  "core": {
+    "release": {
+      "id": "core",
+      "version": "3.0.0",
+      "url": "https://raw.githubusercontent.com/SilentLuxRay/AI-Visual-Editor/main/updates/3.0.0/core.zip",
+      "api": 1,
+      "min_core": "3.0.0",
+      "max_core": "4.0.0",
+      "sha256": "a2fc3c763f89ce6cf139e7d40e83a30c884632ba0a6ddce50d5e3866dc5a79b6"
+    },
+    "signature": "IEtT+I6CF0TQMxwqIjyS0MuVJ9+XV52xR9QgmCQAVH6aPCtl2Ld1ubGn+7XoA1U7LpM+wE6fp7qwfEUFHhzZBg=="
+  },
+  "io.github.silentluxray.manga": {
+    "release": {
+      "id": "io.github.silentluxray.manga",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/SilentLuxRay/AI-Visual-Editor/main/updates/3.0.0/io.github.silentluxray.manga.zip",
+      "api": 1,
+      "min_core": "3.0.0",
+      "max_core": "4.0.0",
+      "sha256": "41dd8de542d759305853731a2ab7a45d2d1edcd131a1bf25016359518f820d3b"
+    },
+    "signature": "GkBhXCvJ/YnBgoRGybRAFh4Kg81Z4JBxnbtB9w38y7vrkkbHem7XyTJsfR3aZfc2JEmweXpT7kpJHvmsL3JFDA=="
+  },
+  "io.github.silentluxray.media": {
+    "release": {
+      "id": "io.github.silentluxray.media",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/SilentLuxRay/AI-Visual-Editor/main/updates/3.0.0/io.github.silentluxray.media.zip",
+      "api": 1,
+      "min_core": "3.0.0",
+      "max_core": "4.0.0",
+      "sha256": "e2a0cbd242bf3d5da44415807d7d04b4cfb833c364d426551f296d321f202bbd"
+    },
+    "signature": "wRSFmIkKeG+LzYMlmron9ta5+NN4d8uoCdK8Pp+zrPWZr9Ga9EBvAKra0ItIr7bhAfElvwtIKNnOlFqpv/8XDA=="
+  },
+  "lang.it": {
+    "release": {
+      "id": "lang.it",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/SilentLuxRay/AI-Visual-Editor/main/updates/3.0.0/lang.it.zip",
+      "api": 1,
+      "min_core": "3.0.0",
+      "max_core": "4.0.0",
+      "sha256": "190bf558aa475e082a002fa01af631dbca650ccb6e46c491203234cf1cc9d3d8"
+    },
+    "signature": "TBWpbZOUiURjHCerEkpkkyMZl9FJlt1h6W8UevLEAPJqNNnYvGDwcEZwGf4paKB3JBHRTgKkbfwZgLOQdU0GAQ=="
+  }
+}

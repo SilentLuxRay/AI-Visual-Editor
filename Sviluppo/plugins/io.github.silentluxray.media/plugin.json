@@ -1,0 +1,9 @@
+{
+  "id": "io.github.silentluxray.media",
+  "api": 1,
+  "name": "Video and 3D models",
+  "kind": "workspace",
+  "version": "1.0.0",
+  "author": "SilentLuxRay",
+  "description": "Export copies of MP4, MOV and MKV videos and self-contained GLB or glTF models in batches. Save ComfyUI workflows or API prompts as separate JSON files and remove personal notes from workflows. Originals stay intact."
+}

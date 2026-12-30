@@ -1,0 +1,19 @@
+AI Visual Editor 3.0.0  |  Windows x64  |  SilentLuxRay
+
+Extract the entire ZIP into a writable folder and run AI Visual Editor 3.exe.
+Keep version 2 in a separate folder. No system Python is required.
+Choose Settings > Language for Italian. Enable optional tools under Settings > Plugins.
+Use Settings > Updates to check for signed component updates. Startup checks are optional.
+Back up app/profilo, app/preferenze.ini, app/resources, your projects and Output before moving.
+If you used a release candidate, transfer your preferences and personal assets only.
+Do not replace the new program files with old ones.
+
+ITALIANO
+Estrai tutto lo ZIP in una cartella scrivibile e avvia AI Visual Editor 3.exe.
+Tieni la versione 2 separata. In Settings > Language scegli Italiano.
+Abilita Manga e Video e modelli 3D da Impostazioni > Plugin.
+Controlla gli aggiornamenti firmati da Impostazioni > Aggiornamenti.
+Prima di spostare il programma conserva app/profilo, app/preferenze.ini,
+app/resources, progetti e Output. Dalle RC trasferisci solo i dati personali.
+
+https://github.com/SilentLuxRay/AI-Visual-Editor

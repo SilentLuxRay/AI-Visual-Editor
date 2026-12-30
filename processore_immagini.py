@@ -1184,6 +1184,14 @@ class ImageProcessor:
         """Scarica la nuova versione, la verifica, salva una copia di sicurezza
         della corrente e la sostituisce. Non riavvia da solo: lo decide l'utente."""
         info = getattr(self, "_update_info", None)
+        # Version 3 has its own runtime. Never combine it with the v2 installation.
+        if info and self._version_tuple(info["tag"]) >= (3,):
+            italian = self.current_lang.lower().startswith("it")
+            text = ("La versione 3 richiede il pacchetto completo. Estrai lo ZIP Windows in una nuova cartella e conserva questa installazione. Aprire GitHub?"
+                    if italian else "Version 3 needs the full Windows package. Extract it to a new folder and keep this installation. Open GitHub?")
+            if messagebox.askyesno(self.tr("u_section"), text):
+                self.open_releases_page()
+            return
         if not info:
             self.open_releases_page(); return
         if getattr(sys, "frozen", False):
